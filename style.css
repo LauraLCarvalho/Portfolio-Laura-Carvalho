@@ -291,3 +291,34 @@ footer .logo {
     color: var(--destaque-claro);
     font-size: 0.9rem;
 }
+.menu-item {
+    position: relative;
+}
+
+.menu-item > a::after {
+    content: " ▾";
+    font-size: 0.8em;
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 13rem;
+    margin: 0;
+    padding: 1.2rem 1.5rem;
+    list-style: none;
+    flex-direction: column;
+    gap: 0.9rem;
+    background-color: #ffffff;
+    border: 1px solid var(--destaque-claro);
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    z-index: 10;
+}
+
+.menu-item:hover .submenu,
+.menu-item:focus-within .submenu {
+    display: flex;
+}
