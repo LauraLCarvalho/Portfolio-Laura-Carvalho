@@ -1,1 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projetos | Laura Carvalho</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <a class="logo" href="index.html">Laura Carvalho</a>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="projetos.html">Projetos</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="contato.html">Contato</a>
+        </nav>
+    </header>
+<main>
+    <section class="projeto-topo">
+        <p class="rotulo">Projeto 1</p>
+        <h1><em>Hydrocool</em>: uma parada de ônibus que se adapta ao clima.</h1>
+        <p class="apoio">Sistema de resfriamento para paradas de ônibus de Recife, criado para o projeto Experienciando o Recife.</p>
+    </section>
+
+    <section class="projeto-detalhe">
+        <article>
+            <h2>O problema</h2>
+            <p>Em Recife, trabalhadores, estudantes e idosos esperam o ônibus em paradas quentes, úmidas e pouco ventiladas. Ventiladores sozinhos não bastam no calor intenso, e nebulizadores comuns molham as pessoas e desperdiçam água quando o ar já está muito úmido.</p>
+
+            <h2>A solução</h2>
+            <p>O Hydrocool combina <strong>ventilação</strong> e <strong>névoa de água</strong> e usa sensores para escolher o que ligar. Com passageiros e ar favorável à evaporação, ativa os dois. Se a umidade estiver muito alta, mantém só a ventilação. Sem ninguém na parada, entra em modo de espera.</p>
+
+            <h2>O protótipo</h2>
+            <p>Montamos uma parada em <em>escala Barbie</em> de MDF, com a caixa do ventilador em acrílico sob o teto. A eletrônica usa um ESP32, um sensor de presença, um sensor de temperatura e umidade e um atomizador ultrassônico.</p>
+        </article>
+
+        <aside class="ficha">
+            <h2>Ficha técnica</h2>
+            <ul>
+                <li><strong>Papel:</strong> [seu papel no grupo]</li>
+                <li><strong>Equipe:</strong> [nomes]</li>
+                <li><strong>Materiais:</strong> MDF e acrílico</li>
+                <li><strong>Eletrônica:</strong> ESP32, PIR, DHT22</li>
+                <li><strong>Escala:</strong> parada de 56 × 36 cm</li>
+            </ul>
+        </aside>
+    </section>
+    <section class="status">
+    <p class="rotulo">Status</p>
+    <h2>Em construção</h2>
+    <div class="colunas">
+        <article>
+            <p class="numero">01</p>
+            <h3>Maquete física</h3>
+            <p>Corte e montagem da parada em MDF e da caixa do ventilador em acrílico.</p>
+        </article>
+        <article>
+            <p class="numero">02</p>
+            <h3>Eletrônica</h3>
+            <p>Ligação do ESP32 com os sensores, o ventilador e o atomizador.</p>
+        </article>
+        <article>
+            <p class="numero">03</p>
+            <h3>Testes</h3>
+            <p>Comparar o funcionamento adaptativo com um sistema estático em diferentes condições de temperatura, umidade e presença.</p>
+        </article>
+    </div>
+</section>
+</main>
 
