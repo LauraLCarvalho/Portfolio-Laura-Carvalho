@@ -325,3 +325,77 @@ footer .logo {
 .fundo-suave {
     background-color: var(--fundo-suave);
 }
+.simulador {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.controle {
+    margin-top: 1.5rem;
+}
+
+.controle label {
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.controle input[type="range"] {
+    width: 100%;
+    accent-color: var(--destaque);
+}
+
+.resultado {
+    background-color: var(--fundo-suave);
+    padding: 2rem;
+    border-radius: 6px;
+}
+
+.resultado p {
+    color: var(--texto-suave);
+    line-height: 1.6;
+}
+
+.estados {
+    list-style: none;
+    margin: 1.5rem 0 0;
+    padding: 0;
+    display: flex;
+    gap: 1rem;
+}
+
+.estados li {
+    padding: 0.5rem 1.2rem;
+    border: 1px solid var(--destaque-claro);
+    border-radius: 999px;
+    color: var(--texto-suave);
+}
+
+.estados li.ligado {
+    background-color: var(--destaque);
+    border-color: var(--destaque);
+    color: #ffffff;
+}
+
+@media (max-width: 800px) {
+    .simulador {
+        grid-template-columns: 1fr;
+    }
+}
+.projeto-figura {
+    margin: 2rem 0 0;
+}
+
+.projeto-figura img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+.projeto-figura figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    color: var(--texto-suave);
+}
