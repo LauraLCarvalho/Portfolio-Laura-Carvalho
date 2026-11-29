@@ -322,3 +322,6 @@ footer .logo {
 .menu-item:focus-within .submenu {
     display: flex;
 }
+.fundo-suave {
+    background-color: var(--fundo-suave);
+}
