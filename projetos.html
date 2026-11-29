@@ -79,6 +79,39 @@
         </article>
     </div>
 </section>
+<section class="simulador" id="simulador">
+        <div>
+            <p class="rotulo">Simulador</p>
+            <h2>Teste a lógica do <em>Hydrocool</em></h2>
+            <p class="apoio">Ajuste as condições da parada e veja o que o sistema decidiria ligar.</p>
+
+            <div class="controle">
+                <label for="temperatura">Temperatura: <span id="valor-temperatura">30</span> °C</label>
+                <input type="range" id="temperatura" min="20" max="40" value="30">
+            </div>
+
+            <div class="controle">
+                <label for="umidade">Umidade do ar: <span id="valor-umidade">60</span> %</label>
+                <input type="range" id="umidade" min="30" max="100" value="60">
+            </div>
+
+            <div class="controle">
+                <label for="presenca">
+                    <input type="checkbox" id="presenca" checked>
+                    Há passageiros na parada
+                </label>
+            </div>
+        </div>
+
+        <div class="resultado" aria-live="polite">
+            <h3 id="resultado-titulo">Carregando...</h3>
+            <p id="resultado-texto"></p>
+            <ul class="estados">
+                <li id="estado-ventilador">Ventilador</li>
+                <li id="estado-nevoa">Névoa</li>
+            </ul>
+        </div>
+    </section>
 <section class="projeto" id="robotica">
         <p class="rotulo">Educação</p>
         <h2>Curso de robótica para estudantes neurodivergentes</h2>
