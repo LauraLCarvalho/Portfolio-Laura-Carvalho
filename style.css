@@ -101,19 +101,14 @@ h1 em {
     gap: 3rem;
     align-items: end;
 }
-
-.sobre-foto {
-    margin: 0;
-}
-
-.sobre-foto img {
-    width: 100%;
-    aspect-ratio: 4 / 5;
-    object-fit: cover;
+.sobre-hero.sem-foto {
     display: block;
-    border-radius: 6px;
+    padding-bottom: 1rem;
 }
 
+.sobre-hero.sem-foto h1 {
+    max-width: 18ch;
+}
 
 .intro {
     max-width: 48rem;
