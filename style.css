@@ -399,3 +399,8 @@ footer .logo {
     font-size: 0.9rem;
     color: var(--texto-suave);
 }
+.ficha .botao {
+    display: block;
+    text-align: center;
+    margin-top: 0.75rem;
+}
