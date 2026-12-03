@@ -1,141 +1,111 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projetos | Laura Carvalho</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projetos | Laura Carvalho</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
+
 <body>
+  <header class="site-header">
+    <a class="site-brand" href="index.html">
+      ← Voltar ao início
+    </a>
+  </header>
+  <main class="content-page">
+    <section class="page-intro">
+      <p class="eyebrow">Meu trabalho</p>
+      <h1>Ideias que ganham <em>forma</em>.</h1>
+      <p class="lead">Projetos que conectam tecnologia, criatividade e impacto na experiência das pessoas.</p>
+    </section>
 
-    <header>
-        <a class="logo" href="index.html">Laura Carvalho</a>
-        <nav>
-           <a href="index.html">Início</a>
-    <div class="menu-item">
-        <a href="projetos.html">Projetos</a>
-        <ul class="submenu">
-            <li><a href="projetos.html#hydrocool">Hydrocool</a></li>
-            <li><a href="robotica.html">Curso de Robótica</a></li>
-            <li><a href="lala.html">LALA</a></li>
+    <section class="project-feature" id="hydrocool">
+      <div class="project-copy">
+        <p class="eyebrow">Projeto 1 · CESAR School</p>
+        <h2><em>Hydrocool</em>: uma parada de ônibus que se adapta ao clima.</h2>
+        <p class="lead">Sistema de resfriamento para as paradas de ônibus de Recife, criado para o projeto
+          Experienciando o Recife da CESAR School.</p>
+        <h3>O problema</h3>
+        <p>Em Recife, trabalhadores, estudantes e idosos esperam o ônibus em paradas quentes, úmidas e pouco ventiladas.
+          Ventiladores sozinhos não bastam no calor intenso, fazendo com que a experiência na parada de ônibus seja
+          negativa.</p>
+        <h3>A solução</h3>
+        <p>O Hydrocool combina <strong>ventilação</strong> e <strong>névoa de água</strong> e usa sensores para escolher
+          o que ligar. Com passageiros e ar favorável à evaporação, ativa os dois. Se a umidade estiver muito alta,
+          mantém só a ventilação. Sem ninguém na parada, entra em modo de espera.</p>
+        <h3>O protótipo</h3>
+        <p>Estamos construindo uma parada de MDF, com a caixa do ventilador em acrílico sob o teto. O circuito
+          eletrônico usa um ESP32, um sensor de presença, um sensor de temperatura e umidade e um atomizador
+          ultrassônico.</p>
+        <figure class="project-image"><img src="hydrocool3D.png" alt="Modelo 3D do protótipo Hydrocool">
+          <figcaption>Modelo 3D do protótipo (parada de 56 × 36 cm sobre uma mesa de 60 × 40 cm).</figcaption>
+        </figure>
+      </div>
+      <aside class="info-card">
+        <p class="eyebrow">Conheça o projeto</p>
+        <h3>Hydrocool</h3>
+        <p>Acesse o site do projeto para conhecer mais detalhes.</p><a class="pill-link"
+          href="https://sites.google.com/cesar.school/grupo-6-projeto-1/home" target="_blank"
+          rel="noopener noreferrer">Visitar o site ↗</a>
+      </aside>
+    </section>
+
+    <section class="soft-section">
+      <p class="eyebrow">Status</p>
+      <h2>Em <em>construção</em>.</h2>
+      <div class="three-columns">
+        <article><span class="step">01</span>
+          <h3>Maquete física</h3>
+          <p>Corte e montagem da parada em MDF e da caixa do ventilador em acrílico.</p>
+        </article>
+        <article><span class="step">02</span>
+          <h3>Circuito</h3>
+          <p>Ligação do ESP32 com os sensores, o ventilador e o atomizador.</p>
+        </article>
+        <article><span class="step">03</span>
+          <h3>Testes</h3>
+          <p>Comparar o funcionamento adaptativo com um sistema estático em diferentes condições de temperatura, umidade
+            e presença.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="simulator" id="simulador">
+      <div>
+        <p class="eyebrow">Interação</p>
+        <h2>Teste a lógica do <em>Hydrocool</em>.</h2>
+        <p class="lead">Ajuste as condições da parada e veja o que o sistema decidiria ligar.</p>
+        <div class="control"><label for="temperatura">Temperatura: <output id="valor-temperatura">30</output>
+            °C</label><input type="range" id="temperatura" min="20" max="40" value="30"></div>
+        <div class="control"><label for="umidade">Umidade do ar: <output id="valor-umidade">60</output> %</label><input
+            type="range" id="umidade" min="30" max="100" value="60"></div>
+        <label class="check-control"><input type="checkbox" id="presenca" checked> Há passageiros na parada</label>
+      </div>
+      <div class="result-card" aria-live="polite">
+        <p class="eyebrow">Resposta do sistema</p>
+        <h3 id="resultado-titulo">Carregando...</h3>
+        <p id="resultado-texto"></p>
+        <ul class="states">
+          <li id="estado-ventilador">Ventilador</li>
+          <li id="estado-nevoa">Névoa</li>
         </ul>
-    </div>
-    <a href="sobre.html">Sobre</a>
-    <a href="contato.html">Contato</a>
-        </nav>
-    </header>
-<main>
-    <section class="projeto-topo">
-        <p class="rotulo">Projeto 1</p>
-        <h1><em>Hydrocool</em>: uma parada de ônibus que se adapta ao clima.</h1>
-        <p class="apoio">Sistema de resfriamento para paradas de ônibus de Recife, criado para o projeto Experienciando o Recife da CESAR School.</p>
+      </div>
     </section>
 
-    <section class="projeto-detalhe">
-        <article>
-            <h2>O problema</h2>
-            <p>Em Recife, trabalhadores, estudantes e idosos esperam o ônibus em paradas quentes, úmidas e pouco ventiladas. Ventiladores sozinhos não bastam no calor intenso, fazendo com que a experiência na parada de ônibus seja negativa.</p>
 
-            <h2>A solução</h2>
-            <p>O Hydrocool combina <strong>ventilação</strong> e <strong>névoa de água</strong> e usa sensores para escolher o que ligar. Com passageiros e ar favorável à evaporação, ativa os dois. Se a umidade estiver muito alta, mantém só a ventilação. Sem ninguém na parada, entra em modo de espera.</p>
-
-            <h2>O protótipo</h2>
-            <p>Estamos construindo uma parada de MDF, com a caixa do ventilador em acrílico sob o teto. O circuito eletrônico usa um ESP32, um sensor de presença, um sensor de temperatura e umidade e um atomizador ultrassônico.</p>
-            <figure class="projeto-figura">
-                <img src="hydrocool3D.png" alt="Modelo 3D da parada de ônibus Hydrocool, com teto escuro, bonecos sentados e em pé ao redor do banco, palmeiras, poste de luz e, ao lado, a caixa do ventilador com três hélices">
-                <figcaption>Modelo 3D do protótipo (parada de 56 × 36 cm sobre uma mesa de 60 × 40 cm).</figcaption>
-</figure>
-        </article>
-
-        <aside class="ficha">
-            <h2>Ficha técnica</h2>
-            <p>Acesse o site do projeto</p>
-            <a class="botao" href="https://sites.google.com/cesar.school/grupo-6-projeto-1/home" target="_blank" rel="noopener noreferrer">Visitar o site</a>
-        </aside>
-    </section>
-    <section class="status">
-    <p class="rotulo">Status</p>
-    <h2>Em construção</h2>
-    <div class="colunas">
-        <article>
-            <p class="numero">01</p>
-            <h3>Maquete física</h3>
-            <p>Corte e montagem da parada em MDF e da caixa do ventilador em acrílico.</p>
-        </article>
-        <article>
-            <p class="numero">02</p>
-            <h3>Eletrônica</h3>
-            <p>Ligação do ESP32 com os sensores, o ventilador e o atomizador.</p>
-        </article>
-        <article>
-            <p class="numero">03</p>
-            <h3>Testes</h3>
-            <p>Comparar o funcionamento adaptativo com um sistema estático em diferentes condições de temperatura, umidade e presença.</p>
-        </article>
-    </div>
-</section>
-<section class="simulador" id="simulador">
-        <div>
-            <p class="rotulo">Simulador</p>
-            <h2>Teste a lógica do <em>Hydrocool</em></h2>
-            <p class="apoio">Ajuste as condições da parada e veja o que o sistema decidiria ligar.</p>
-
-            <div class="controle">
-                <label for="temperatura">Temperatura: <span id="valor-temperatura">30</span> °C</label>
-                <input type="range" id="temperatura" min="20" max="40" value="30">
-            </div>
-
-            <div class="controle">
-                <label for="umidade">Umidade do ar: <span id="valor-umidade">60</span> %</label>
-                <input type="range" id="umidade" min="30" max="100" value="60">
-            </div>
-
-            <div class="controle">
-                <label for="presenca">
-                    <input type="checkbox" id="presenca" checked>
-                    Há passageiros na parada
-                </label>
-            </div>
-        </div>
-
-        <div class="resultado" aria-live="polite">
-            <h3 id="resultado-titulo">Carregando...</h3>
-            <p id="resultado-texto"></p>
-            <ul class="estados">
-                <li id="estado-ventilador">Ventilador</li>
-                <li id="estado-nevoa">Névoa</li>
-            </ul>
-        </div>
-    </section>
-<section class="projeto" id="robotica">
-        <p class="rotulo">Educação</p>
-        <h2>Curso de robótica para estudantes neurodivergentes</h2>
-        <p class="apoio">Curso criado pela CESAR School para apoiar estudantes neurodivergentes no desenvolvimento de habilidades profissionais e sociais.</p>
-        <a class="botao" href="robotica.html">Ver página do curso</a>
-    </section>
-<section class="projeto" id="lala">
-        <p class="rotulo">Liderança</p>
-        <h2>LALA: Admission Officer</h2>
-        <p class="apoio">Atuei no processo seletivo de um programa de liderança latino-americano.</p>
-        <a class="botao" href="lala.html">Ver página do LALA</a>
-    </section>
-</main>
-<footer>
-   <div>
-        <p class="logo">Laura Carvalho</p>
-        <p class="rodape-frase">Estudante de Ciência da Computação.</p>
-    </div>
-    <ul class="rodape-links">
-        <li><a href="mailto:lauralc2007@gmail.com">E-mail</a></li>
-        <li><a href="https://www.linkedin.com/in/lauracarvalhoo/">LinkedIn</a></li>
-        <li><a href="https://github.com/LauraLCarvalho" target="_blank">GitHub</a></li>
-    </ul>
-    <p class="rodape-copy">© 2026 Laura Carvalho</p> 
-</footer>
+  </main>
+  <footer class="site-footer"><span>Laura Carvalho</span><span>Estudante de Ciência da Computação.</span><span><a
+        href="mailto:lauralc2007@gmail.com">E-mail</a> · <a
+        href="https://www.linkedin.com/in/lauracarvalhoo/">LinkedIn</a> · <a href="https://github.com/LauraLCarvalho"
+        target="_blank" rel="noopener noreferrer">GitHub</a></span><small>© 2026 Laura Carvalho</small></footer>
 </body>
-</html>    
 
+</html>
